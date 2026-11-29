@@ -43,4 +43,4 @@
 
 ## License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the MIT License. See `[LICENSE](https://github.com/SBDG-0/spt_miyako_names_portrait/blob/main/LICENSE)` for more information.
